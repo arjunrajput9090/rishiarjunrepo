@@ -82,8 +82,6 @@ class Constractor{
 	System.out.println(s);
 	String s1 = "hallo arjun rajput ";
 	System.out.println(s1);
-	String s2 = "hallo arjun rajput ";
-	System.out.println(s2);
 
 }
 
