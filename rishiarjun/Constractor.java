@@ -5,6 +5,7 @@
 // 	Demo()
 // 	{
 //       System.out.println("Constractor");
+system.out.println("rishi");
 // 	}
 // 	{
 // 	  System.out.println("Non static block ");
